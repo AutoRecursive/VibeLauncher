@@ -1,0 +1,21 @@
+{
+  "name": "vibelauncher-upload-server",
+  "version": "1.0.0",
+  "description": "Upload server for VibeLauncher",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "multer": "^2.0.0",
+    "archiver": "^6.0.1",
+    "qrcode": "^1.5.3",
+    "bonjour-service": "^1.2.0",
+    "ip": "^2.0.1",
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0"
+  }
+}
+
